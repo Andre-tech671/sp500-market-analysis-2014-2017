@@ -2,7 +2,7 @@
 
 [![Python](https://img.shields.io/badge/Python-3.x-blue.svg)](https://www.python.org/)
 [![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-orange.svg)](https://jupyter.org/)
-[![Track](https://img.shields.io/badge/Track-A_Data_Analytics-green.svg)]()
+![Track](https://img.shields.io/badge/Track-A_Data_Analytics-green.svg)
 
 An end-to-end equity market analysis of S&P 500 constituents covering **January 2, 2014 through December 29, 2017**. The project inspects the data, analyzes market-wide and benchmark performance, calculates return and risk statistics, examines trading-volume behavior, validates dashboard calculations independently, and converts the findings into actionable business recommendations.
 
